@@ -1,13 +1,13 @@
 {
-  "tag_name": "v2.0.0",
-  "name": "JavRanking 影片排行榜 v2.0.0",
-  "body": "## v2.0.0\n\n完成已确认入口的七个榜单更新：\n\n- `weekly_hot`\n- `javlibrary_monthly`\n- `fanza_monthly`\n- `javdb_censored_monthly`\n- `awarded`\n- `javlibrary`\n- `javdb_top250`\n\n主要变化：\n\n- 月榜从上游目录动态发现最新已发布月份。\n- FANZA 月榜自动映射到上游 DMM 月榜入口。\n- 默认每日 04:20 执行同步。\n- 同一轮同步共享月榜目录读取结果。\n- 本地已有影片直接复用，仅对缺失影片执行导入。\n- 单榜失败会保留旧数据，并继续处理其他榜单。\n- 安装包采用 Sakura 可识别的根级 `manifest.json` 布局。\n- 保留神作榜缓存和下载重试机制。\n\n验证：\n\n- 本地离线测试：24 passed，11 skipped（需要真实 Host API 的测试）。\n- Host API stub 插件测试：11 passed。\n- 飞牛 NAS / SakuraMedia v0.17.2 实测通过，插件加载正常，七榜完整同步任务 completed。\n- NAS 实测已确认七个榜单均成功写入，历史 `dmm_weekly` 数据保留。\n\n已知限制：榜单元数据依赖上游来源的可用性和覆盖率；未确认独立入口的 `javranking_top250` 不包含在本版本中。\n",
-  "published_at": "2026-12-13T09:56:12Z",
+  "tag_name": "v2.1.2",
+  "name": "JavRanking 影片排行榜 v2.1.2",
+  "body": "# v2.1.2\r\n\r\n这是 v2.1.1 的补丁版本，修正插件清单中的仓库归属信息，确保 SakuraMedia 插件市场和插件自身都指向主仓库。\r\n\r\n## 修复\r\n\r\n- 将插件作者更正为 `InkiChang`。\r\n- 将插件主页更正为 https://github.com/InkiChang/sakuramedia_javranking。\r\n- 同步更新安装包版本、构建说明、User-Agent、CI 产物名称和清单回归测试。\r\n\r\n## 兼容性\r\n\r\n- SakuraMedia Host API：20\r\n- Python：`>=3.10,<3.11`\r\n- 无额外 Python 第三方依赖。\r\n\r\n## 安装\r\n\r\n下载 [sakuramedia_javranking-2.1.2.zip](./sakuramedia_javranking-2.1.2.zip)，在 SakuraMedia 客户端通过插件安装入口上传，然后重启 SakuraMedia 后端服务。\r\n\r\nSHA256：`deb8122e60f6b70fe5b20ca8a784ed0ffed47e8a0fefe1b804a262e83cc5bf66`\r\n",
+  "published_at": "2026-12-30T04:15:03Z",
   "assets": [
     {
-      "name": "sakuramedia_javranking-2.0.0.zip",
-      "browser_download_url": "https://github.com/InkiChang/sakuramedia_javranking/releases/download/v2.0.0/sakuramedia_javranking-2.0.0.zip",
-      "digest": "sha256:e8be534d87af2043de1422603a9c210d04dfccd70d6b16088a615409d330a421"
+      "name": "sakuramedia_javranking-2.1.2.zip",
+      "browser_download_url": "https://github.com/InkiChang/sakuramedia_javranking/releases/download/v2.1.2/sakuramedia_javranking-2.1.2.zip",
+      "digest": "sha256:deb8122e60f6b70fe5b20ca8a784ed0ffed47e8a0fefe1b804a262e83cc5bf66"
     }
   ]
 }
